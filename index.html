@@ -1,22 +1,123 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="zh">
 <head>
     <meta charset="UTF-8">
-    <title>我的第一个GitHub Pages网站</title>
+    <title>codd的有声相册</title>
     <style>
         body {
-            font-family: "微软雅黑", sans-serif;
-            text-align: center;
-            margin-top: 100px;
-            background-color: #f0f4f8;
+            font-family: "Microsoft Yahei", sans-serif;
+            margin: 20px;
         }
         h1 {
-            color: #2c3e50;
+            color: #333;
+            border-bottom: 2px solid #ccc;
+            padding-bottom: 10px;
+        }
+        .nav {
+            margin: 20px 0;
+        }
+        .nav a {
+            margin-right: 20px;
+            text-decoration: none;
+            color: #0066cc;
+        }
+        .album-section {
+            margin: 50px 0;
+            padding-top: 20px;
+        }
+        .album-section h2 {
+            color: #555;
+            font-size: 20px;
+        }
+        .gallery img {
+            width: 300px;
+            height: 200px;
+            object-fit: cover;
+            margin: 10px;
+            border: 2px solid #eee;
+            border-radius: 8px;
+        }
+        audio {
+            margin: 10px 0;
+            width: 300px;
         }
     </style>
 </head>
 <body>
-    <h1>🎉 Hello GitHub Pages!</h1>
-    <p>这是我的第一个个人网站~</p>
+    <h1>cpdd的有声相册</h1>
+
+    <!-- 锚点导航 -->
+    <div class="nav">
+        <a href="#beauty">广东靓女</a>
+        <a href="#male">猛男</a>
+        <a href="#scientist">比比拉布</a>
+    </div>
+
+    <!-- 美女分区 -->
+    <div class="album-section" id="beauty">
+        <h2>美女</h2>
+        <p>这里是我心仪美女的靓照，天姿国色倾城无双，一看难忘。</p>
+        <div class="gallery">
+            <a href="https://picsum.photos/id/1027/800/600" target="_blank">
+                <img src="https://picsum.photos/id/1027/300/200" alt="古风美女">
+            </a>
+            <a href="https://picsum.photos/id/1025/800/600" target="_blank">
+                <img src="https://picsum.photos/id/1025/300/200" alt="气质美女">
+            </a>
+        </div>
+        <!-- 在线音频：轻音乐 -->
+        <audio controls>
+            <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+        
+    </div>
+
+    <!-- 型男分区 -->
+    <div class="album-section" id="male">
+        <h2>型男</h2>
+        <p>海南椰汁，顶呱呱</p>
+        <div class="gallery">
+            <a href="images/李明轩.jpg" target="_blank">
+                <img src="images/李明轩.jpg" alt="李明轩">
+            </a>
+            <a href="images/不知火舞.jpg" target="_blank">
+                <img src="images/不知火舞.jpg" alt="不知火舞">
+            </a>
+            <a href="images/噶囧西.jpg" target="_blank">
+                <img src="images/噶囧西.jpg" alt="噶囧">
+            </a>
+        </div>
+        <!-- 在线音频：爵士音乐 -->
+        <audio controls>
+            <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3" type="audio/mpeg">
+        
+    </div>
+
+
+    <div class="album-section" id="scientist">
+        <h2>生物学</h2>
+        <p>网络热门生物学</p>
+        <div class="gallery">
+            <a href="images/比比拉布.jpg" target="_blank">
+                <img src="images/比比拉布.jpg" alt="香蕉君">
+            </a>
+            <a href="images/巴巴博一.jpg" target="_blank">
+                <img src="images/巴巴博一.jpg" alt="猫头鹰">
+            </a>
+            <a href="images/歪比巴卜.jpg" target="_blank">
+                <img src="images/歪比巴卜.jpg" alt="铁头">
+            </a>
+            <a href="images/我的刀盾.jpg" target="_blank">
+                <img src="images/我的刀盾.jpg" alt="狗蛙">
+            </a>
+            <a href="images/咕咕嘎嘎.jpg" target="_blank">
+                <img src="images/咕咕嘎嘎.jpg" alt="练习生">
+            </a>
+        </div>
+    
+        <audio controls>
+            <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+        
+    </div>
+
 </body>
 </html>
